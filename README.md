@@ -1,6 +1,6 @@
 ### Hi there ☄️ 🦠 🦕 🐒 ⛹️‍♂️ 👋
 
-I'm a development economist from Colombia with 5 years of experience in applied research, data analysis, and public policy. Currently, I'm a Research Assistant at the [IMAGINA Research Center](https://imagina.uniandes.edu.co/), Universidad de los Andes. The focus of my work is human development and social protection, linking academic research with government projects and collaborating with civil society organizations.
+I'm a development economist from Colombia with 5 years of experience in applied research, data analysis, and public policy. Currently, I'm a Graduate Research Assistant at the [IMAGINA Research Center](https://imagina.uniandes.edu.co/), Universidad de los Andes. The focus of my work is human development and social protection, linking academic research with government projects and collaborating with civil society organizations.
 
 I specialize in:
 
@@ -10,7 +10,7 @@ I specialize in:
 * 🤖 AI in research: large language models and NLP for text-heavy data, and AI coding agents in my daily workflow
 * ⛹️‍♂️ Reproducible research
 
-I am skilled in using Stata, R, Python, and SQL; I have provided support for randomized evaluations from the stage of designing the instrument through to the analysis phase, carried out impact evaluations, and have worked closely with research teams, government agencies, and civil society partners on projects in the areas of health, early childhood and youth, and violence prevention. In all my analytical work, I prioritize transparency, reproducibility, and clarity.
+I am skilled in using Stata, R, Python, SQL, SurveyCTO, Git, and Power BI; I have provided support for randomized evaluations from the stage of designing the instrument through to the analysis phase, carried out impact evaluations, and have worked closely with research teams, government agencies, and civil society partners on projects in the areas of health, childhood and adolescence, and violence prevention. In all my analytical work, I prioritize transparency, reproducibility, and clarity.
 
 ---
 
